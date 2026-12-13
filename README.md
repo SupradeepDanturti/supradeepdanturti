@@ -67,7 +67,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SupradeepDanturti&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SupradeepDanturti&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SupradeepDanturti&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8"/>
 
 <br/>
@@ -82,7 +82,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SupradeepDanturti&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"/>
+<img src="https://github-trophies.vercel.app/?username=SupradeepDanturti&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7"/>
 
 </div>
 
@@ -92,15 +92,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SupradeepDanturti&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://ghchart.rshah.org/7AA2F7/SupradeepDanturti" alt="Contribution chart"/>
 
 </div>
 
 ---
 
 <div align="center">
-
-### 💡 *"Data is the new oil, but insight is the engine."*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
 
