@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Supradeep%20Danturti&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20•%20Machine%20Learning%20•%20Engineering&descAlignY=52&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Supradeep%20Danturti&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20•%20Machine%20Learning%20•%20Data&descAlignY=52&descSize=16"/>
 
 <a href="https://github.com/SupradeepDanturti">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Data+%26+ML+Engineer+%40+PwC+Canada;Python+%7C+PyTorch+%7C+TensorFlow;Building+with+data%2C+one+commit+at+a+time;Based+in+Toronto+%F0%9F%87%A8%F0%9F%87%A6" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=AI+Engineer+%40+PwC+Canada;Python+%7C+PyTorch+%7C+TensorFlow;Building+with+data%2C+one+commit+at+a+time;Based+in+Toronto+%F0%9F%87%A8%F0%9F%87%A6" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -22,7 +22,7 @@
 ## 👨‍💻 About Me
 
 - 🏢 Working at **PwC Canada** — Toronto 🇨🇦
-- 🤖 Focused on **Data Engineering, Machine Learning & Analytics**
+- 🤖 **AI Engineer** — building ML systems, LLM applications & data pipelines
 - 🐍 Daily drivers: **Python, Java, PyTorch, TensorFlow**
 - 🌐 Portfolio: **[supradeep.dev](https://supradeep.dev)**
 - 💬 Open to collaborating on ML / data projects
